@@ -1,0 +1,140 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>backend</name>
+    </assembly>
+    <members>
+        <member name="M:backend.Controllers.AuthController.Login(backend.DTOs.LoginDto)">
+            <summary>
+            Login user
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.AuthController.Register(backend.DTOs.CreateUserDto)">
+            <summary>
+            Register new user
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.AuthController.ValidateToken(System.String)">
+            <summary>
+            Validate token
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.GetBooks">
+            <summary>
+            Get all books
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.GetBook(System.Int32)">
+            <summary>
+            Get book by ID
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.GetBooksByCategory(System.String)">
+            <summary>
+            Get books by category
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.SearchBooks(System.String)">
+            <summary>
+            Search books
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.GetCategories">
+            <summary>
+            Get all categories
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.CreateBook(backend.DTOs.CreateBookDto)">
+            <summary>
+            Create a new book (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.UpdateBook(System.Int32,backend.DTOs.UpdateBookDto)">
+            <summary>
+            Update a book (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.BooksController.DeleteBook(System.Int32)">
+            <summary>
+            Delete a book (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.DataController.SeedData">
+            <summary>
+            Seeds initial data into the database
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.DataController.ClearData">
+            <summary>
+            Clears all data from the database (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.GetAllOrders">
+            <summary>
+            Get all orders (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.GetMyOrders">
+            <summary>
+            Get orders for current user
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.GetOrder(System.Int32)">
+            <summary>
+            Get order by ID
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.CreateOrder(backend.DTOs.CreateOrderDto)">
+            <summary>
+            Create a new order
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.UpdateOrderStatus(System.Int32,backend.DTOs.UpdateOrderStatusDto)">
+            <summary>
+            Update order status (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.OrdersController.DeleteOrder(System.Int32)">
+            <summary>
+            Delete an order (Admin only)
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.ReviewsController.GetReviewsByBook(System.Int32)">
+            <summary>
+            Get reviews for a book
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.ReviewsController.GetReview(System.Int32)">
+            <summary>
+            Get review by ID
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.ReviewsController.CreateReview(backend.DTOs.CreateReviewDto)">
+            <summary>
+            Create a new review
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.ReviewsController.UpdateReview(System.Int32,backend.DTOs.UpdateReviewDto)">
+            <summary>
+            Update a review
+            </summary>
+        </member>
+        <member name="M:backend.Controllers.ReviewsController.DeleteReview(System.Int32)">
+            <summary>
+            Delete a review
+            </summary>
+        </member>
+        <member name="T:backend.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:backend.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:backend.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:backend.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

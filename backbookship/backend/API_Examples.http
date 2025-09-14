@@ -1,0 +1,172 @@
+### BookShop API Examples
+### Base URL: https://localhost:7000
+
+### 1. Register a new user
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "username": "johndoe",
+  "firstName": "John",
+  "lastName": "Doe",
+  "password": "password123"
+}
+
+### 2. Login user
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "password": "password123"
+}
+
+### 3. Get all books (no auth required)
+GET {{baseUrl}}/api/books
+
+### 4. Get book by ID
+GET {{baseUrl}}/api/books/1
+
+### 5. Search books
+GET {{baseUrl}}/api/books/search?q=programming
+
+### 6. Get books by category
+GET {{baseUrl}}/api/books/category/Programming
+
+### 7. Get all categories
+GET {{baseUrl}}/api/books/categories
+
+### 8. Create a new book (Admin only)
+POST {{baseUrl}}/api/books
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Advanced C# Programming",
+  "author": "Jane Smith",
+  "description": "A comprehensive guide to advanced C# concepts",
+  "category": "Programming",
+  "rating": 4.8,
+  "stockCount": 25,
+  "path": "/books/advanced-csharp",
+  "coverUrl": "https://example.com/cover.jpg",
+  "formats": [
+    {
+      "format": "ebook",
+      "language": "en",
+      "price": 29.99,
+      "stockCount": 20,
+      "fileSizeMB": 8
+    },
+    {
+      "format": "paperback",
+      "language": "en",
+      "price": 39.99,
+      "stockCount": 5,
+      "pages": 450
+    }
+  ]
+}
+
+### 9. Update a book (Admin only)
+PUT {{baseUrl}}/api/books/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Updated Book Title",
+  "author": "Updated Author",
+  "description": "Updated description",
+  "category": "Programming",
+  "rating": 4.5,
+  "stockCount": 15,
+  "path": "/books/updated-book",
+  "coverUrl": "https://example.com/updated-cover.jpg"
+}
+
+### 10. Delete a book (Admin only)
+DELETE {{baseUrl}}/api/books/1
+Authorization: Bearer {{token}}
+
+### 11. Create a new order
+POST {{baseUrl}}/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "shippingAddress": "123 Main St, City, State 12345",
+  "billingAddress": "123 Main St, City, State 12345",
+  "paymentMethod": "Credit Card",
+  "orderItems": [
+    {
+      "bookId": 1,
+      "bookFormatId": 1,
+      "quantity": 2
+    },
+    {
+      "bookId": 2,
+      "bookFormatId": 3,
+      "quantity": 1
+    }
+  ]
+}
+
+### 12. Get my orders
+GET {{baseUrl}}/api/orders/my-orders
+Authorization: Bearer {{token}}
+
+### 13. Get order by ID
+GET {{baseUrl}}/api/orders/1
+Authorization: Bearer {{token}}
+
+### 14. Update order status (Admin only)
+PUT {{baseUrl}}/api/orders/1/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "status": "Shipped"
+}
+
+### 15. Get all orders (Admin only)
+GET {{baseUrl}}/api/orders
+Authorization: Bearer {{token}}
+
+### 16. Create a review
+POST {{baseUrl}}/api/reviews
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "bookId": 1,
+  "rating": 5,
+  "comment": "Excellent book! Highly recommended for developers."
+}
+
+### 17. Get reviews for a book
+GET {{baseUrl}}/api/reviews/book/1
+
+### 18. Update a review
+PUT {{baseUrl}}/api/reviews/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "rating": 4,
+  "comment": "Good book, but could be better organized."
+}
+
+### 19. Delete a review
+DELETE {{baseUrl}}/api/reviews/1
+Authorization: Bearer {{token}}
+
+### 20. Validate token
+POST {{baseUrl}}/api/auth/validate
+Content-Type: application/json
+
+"{{token}}"
+
+### Variables for testing
+@baseUrl = https://localhost:7000
+@token = YOUR_JWT_TOKEN_HERE

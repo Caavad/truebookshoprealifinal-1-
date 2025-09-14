@@ -1,0 +1,35 @@
+{
+  "ConnectionStrings": {
+    "LocalDefault": "Server=localhost;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "LocalExpress": "Server=localhost\\SQLEXPRESS;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "LocalNamedInstance": "Server=localhost\\INSTANCENAME;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "SQLAuth": "Server=localhost;Database=BookShopDb;User Id=YourUsername;Password=YourPassword;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "RemoteServer": "Server=YOUR_SERVER_IP\\INSTANCENAME;Database=BookShopDb;User Id=YourUsername;Password=YourPassword;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "WithPort": "Server=localhost,1433;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;TrustServerCertificate=true",
+    
+    "WithTimeout": "Server=localhost;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;TrustServerCertificate=true;Connection Timeout=30",
+    
+    "WithEncryption": "Server=localhost;Database=BookShopDb;Trusted_Connection=true;MultipleActiveResultSets=true;Encrypt=true;TrustServerCertificate=false"
+  },
+  
+  "Notes": {
+    "Trusted_Connection": "Использует Windows Authentication (рекомендуется для разработки)",
+    "User Id/Password": "Использует SQL Server Authentication",
+    "TrustServerCertificate": "Игнорирует SSL сертификат (для разработки)",
+    "MultipleActiveResultSets": "Позволяет несколько активных результирующих наборов",
+    "Connection Timeout": "Таймаут подключения в секундах",
+    "Encrypt": "Включает шифрование подключения"
+  },
+  
+  "CommonIssues": {
+    "Cannot connect": "Проверьте, что SQL Server запущен и имя сервера правильно",
+    "Login failed": "Проверьте настройки аутентификации и права пользователя",
+    "Timeout": "Увеличьте Connection Timeout или проверьте сеть",
+    "Certificate": "Добавьте TrustServerCertificate=true для разработки"
+  }
+}
